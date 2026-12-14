@@ -1,6 +1,8 @@
 # Precipitation Monitoring App
 
 ## Overview
+The goal of this project is to help warn of heavy rain approaching the Mikkeli area. It uses observations from surrounding areas to help anticipate incoming rain, and tracks both measured and forecast precipitation for Mikkeli itself.
+
 This project provides a **Gradio-based web application** for monitoring precipitation in South Savo, Finland. It combines:
 - **Actual precipitation data** from Finnish Meteorological Institute (FMI) observation stations.
 - **Predicted precipitation data** from FMI’s Harmonie surface forecast model.
